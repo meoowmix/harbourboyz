@@ -1,24 +1,41 @@
 {
   "station": "41009",
-  "generated_at": "2026-12-07T05:00:22.735369-05:00",
+  "generated_at": "2026-12-07T05:15:14.695976-05:00",
   "current": {
-    "time": "2026-12-07T04:10:00-05:00",
+    "time": "2026-12-07T04:40:00-05:00",
     "height_ft": 2.3,
-    "period_s": 3.4,
+    "period_s": 3.2,
     "direction": "SSE",
     "direction_deg": 157.5,
     "swell": {
-      "height_ft": 1.3,
+      "height_ft": 1.6,
       "period_s": 8.3,
-      "direction": "ENE"
+      "direction": "E"
     },
     "wind_waves": {
       "height_ft": 2.0,
-      "period_s": 3.4,
+      "period_s": 3.2,
       "direction": "SSE"
     }
   },
   "history": [
+    {
+      "time": "2026-12-07T04:40:00-05:00",
+      "height_ft": 2.3,
+      "period_s": 3.2,
+      "direction": "SSE",
+      "direction_deg": 157.5,
+      "swell": {
+        "height_ft": 1.6,
+        "period_s": 8.3,
+        "direction": "E"
+      },
+      "wind_waves": {
+        "height_ft": 2.0,
+        "period_s": 3.2,
+        "direction": "SSE"
+      }
+    },
     {
       "time": "2026-12-07T04:10:00-05:00",
       "height_ft": 2.3,
@@ -815,23 +832,6 @@
       "wind_waves": {
         "height_ft": 0.7,
         "period_s": 3.4,
-        "direction": "E"
-      }
-    },
-    {
-      "time": "2026-12-06T04:40:00-05:00",
-      "height_ft": 2.0,
-      "period_s": 8.3,
-      "direction": "ENE",
-      "direction_deg": 67.5,
-      "swell": {
-        "height_ft": 2.0,
-        "period_s": 8.3,
-        "direction": "ENE"
-      },
-      "wind_waves": {
-        "height_ft": 0.7,
-        "period_s": 3.8,
         "direction": "E"
       }
     }
