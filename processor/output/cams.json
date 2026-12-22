@@ -1,9 +1,9 @@
 {
-  "jetty_park": null,
-  "cocoa_beach_pier": null,
-  "cocoa_beach_streets": null,
-  "rcs": null,
-  "indialantic": null,
-  "melbourne_beach": null,
-  "sebastian_inlet": null
+  "jetty_park": "https://s140.ipcamlive.com/streams/8cwq3la2sify1dvoc/stream.m3u8",
+  "cocoa_beach_pier": "https://s57.ipcamlive.com/streams/39o2gs9lfqoafhxlw/stream.m3u8",
+  "cocoa_beach_streets": "https://s156.ipcamlive.com/streams/9ckfxh876cs9nahul/stream.m3u8",
+  "rcs": "https://s93.ipcamlive.com/streams/5d3ygv6kobqk2uhra/stream.m3u8",
+  "indialantic": "https://s52.ipcamlive.com/streams/34glqpbokmnhc3xc8/stream.m3u8",
+  "melbourne_beach": "https://s133.ipcamlive.com/streams/85raq98f5bmkcpwvw/stream.m3u8",
+  "sebastian_inlet": "https://s164.ipcamlive.com/streams/a4k26i0pcu43ospl8/stream.m3u8"
 }
