@@ -1,24 +1,41 @@
 {
   "station": "41009",
-  "generated_at": "2026-12-30T05:00:23.729855-05:00",
+  "generated_at": "2026-12-30T05:15:19.627582-05:00",
   "current": {
-    "time": "2026-12-30T04:10:00-05:00",
+    "time": "2026-12-30T04:40:00-05:00",
     "height_ft": 4.3,
-    "period_s": 5.9,
-    "direction": "NNW",
-    "direction_deg": 337.5,
+    "period_s": 10.0,
+    "direction": "ENE",
+    "direction_deg": 67.5,
     "swell": {
-      "height_ft": 2.6,
-      "period_s": 9.1,
-      "direction": "E"
+      "height_ft": 3.0,
+      "period_s": 10.0,
+      "direction": "ENE"
     },
     "wind_waves": {
-      "height_ft": 3.3,
-      "period_s": 5.9,
+      "height_ft": 3.0,
+      "period_s": 5.6,
       "direction": "NNW"
     }
   },
   "history": [
+    {
+      "time": "2026-12-30T04:40:00-05:00",
+      "height_ft": 4.3,
+      "period_s": 10.0,
+      "direction": "ENE",
+      "direction_deg": 67.5,
+      "swell": {
+        "height_ft": 3.0,
+        "period_s": 10.0,
+        "direction": "ENE"
+      },
+      "wind_waves": {
+        "height_ft": 3.0,
+        "period_s": 5.6,
+        "direction": "NNW"
+      }
+    },
     {
       "time": "2026-12-30T04:10:00-05:00",
       "height_ft": 4.3,
@@ -815,23 +832,6 @@
       "wind_waves": {
         "height_ft": 1.0,
         "period_s": 3.8,
-        "direction": "NNW"
-      }
-    },
-    {
-      "time": "2026-12-29T04:40:00-05:00",
-      "height_ft": 3.9,
-      "period_s": 8.3,
-      "direction": "NNE",
-      "direction_deg": 22.5,
-      "swell": {
-        "height_ft": 3.6,
-        "period_s": 8.3,
-        "direction": "NNE"
-      },
-      "wind_waves": {
-        "height_ft": 1.0,
-        "period_s": 3.6,
         "direction": "NNW"
       }
     }
